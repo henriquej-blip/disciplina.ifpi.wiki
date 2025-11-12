@@ -1,8 +1,10 @@
 # 1. Escopo do Projeto.
 
-Delimitar as características do projeto. Descrever do que se trata,deixando claro o contexto abordado.
+
+Criando um programa para ajudar na organização é é demandas no processo de advertência, tratando para ser mais automático e eficiente.
 
 # 2. Problema.
+O controle de disciplina precisa ser mais eficiente, para que o processo de advertência seja mais rápido, é que ampliar o acesso para as partes responsável. 
 
 ## 2.1 Instrução do Problema:
 
