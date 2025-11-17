@@ -21,21 +21,22 @@ O controle de disciplina precisa ser mais eficiente (etapas automáticas), para 
 | Falta de registro | Informações não registradas corretamente ou podem se perder |
 | Comunicação falha | Alunos podem não falar para seus pais |
 | Demora no processo | O coordenador tem que assinar documentos e enviar pelo e-mail |
-| Falta de automação | falta de ntificação para o coordenador( 2 advertência caso de expulsão) |
+| Falta de automação | falta de notificação para o coordenador( 2 advertência caso de expulsão) |
 
 # 3. Descrição da Parte Interessada e do Usuário.
 
-| Parte interessada | Função |
+| Parte interessada | Descrever |
 | ----------------- | ------ |
 | Professor | registra ocorrência |
-| Coordenador| analisa registros, toma decisões, aprova ou reprova medidas |
-| Secretaria | controlar documentos e o relatórios |
+| Coordenador| analisa registros, toma decisões, aprova ou reprova medidas encaminha pedagogia|
+| Pedagogia | encaminha essa advertência para os pais, retorna quando tiver o contato |
 | Aluno | Recebe advertências e ver seu histórico |
-| pais | acompanahar e recebem notificações sobre o seu filho/ relatório |
+| pais | acompanhar e recebem notificações sobre o seu filho/ relatório |
 | Direção | Avalia as decisões tomadas e relatórios gerais |
 
-# 4. Visão Geral do Produto
+# 4. Visão Geral do Produto.
 
+O produto tem como meta a criação de um sistema de registro de advertência dos alunos, com o propósito de registrar, organizar 
 ## 4.1 Perspectiva do Produto.
 
 ## 4.2 Resumo dos Recursos.
@@ -45,10 +46,16 @@ O controle de disciplina precisa ser mais eficiente (etapas automáticas), para 
 
 # 5. Recursos do Produto(Funcionalidades).
 
-# 6. Restrições.
+# 6. Caso de Uso.
 
-## 6.1 Restrições de Design.
+## 6.1 Diagrama de caso e de uso.
 
-## 6.2 Restrições de Segurança.
+## 6.2 Fluxo de caso de uso.
+ 
+# 7. Restrições.
 
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+## 7.1 Restrições de Design.
+
+## 7.2 Restrições de Segurança.
+
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
