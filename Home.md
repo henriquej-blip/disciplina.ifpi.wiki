@@ -21,11 +21,17 @@ O controle de disciplina precisa ser mais eficiente, para que o processo de adve
 
 # 3. Descrição da Parte Interessada e do Usuário.
 
+|Parte interessada|função|
+|-----------------|------|
+
 # 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto.
 
 ## 4.2 Resumo dos Recursos.
+
+|Recursos|Descrever o tipo|
+|--------|----------------|
 
 # 5. Recursos do Produto(Funcionalidades).
 
