@@ -38,12 +38,16 @@ O controle de disciplina precisa ser mais eficiente (etapas automáticas), para 
 
 O produto tem como meta a criação de um sistema de registro de advertência dos alunos, com o propósito de registrar, organizar 
 ## 4.1 Perspectiva do Produto.
+Sistema web integrado voltado para gestão disciplinar, com autenticação de usuários, multiacesso e automação de processos. O produto substituirá planilhas e documentos físicos, centralizando informações em um único ambiente.
 
 ## 4.2 Resumo dos Recursos.
 
 |Recursos|Descrever o tipo|
 |--------|----------------|
-
+| Cadastro de advertências | Registra todos os dados da ocorrência |
+| Classificação por tipo | Ex: leve, média, grave |
+| Histórico por aluno | Visualização em ordem cronológica |
+| Acesso multiusuário |  |
 # 5. Recursos do Produto(Funcionalidades).
 
 # 6. Caso de Uso.
@@ -59,3 +63,18 @@ O produto tem como meta a criação de um sistema de registro de advertência do
 ## 7.2 Restrições de Segurança.
 
 ## 7.3 Restrições de Metodologia (Processos e Ferramentas)
+
+resumo:(entrevista)
+o procedimento posposto foi antigo 
+* o pai tem que assinar a automação não poderia 
+* ETEP
+# imagina  um sistemas de concordância de termos 
+#imagina um sistemas que informe tipo um resumo de advertência para ter acesso para o multi uso das analises
+#quem dar a inflação. a oral e a escrita o coordenador que dar.
+# diretor de ensino: oral, escrita e suspensão
+# diretor geral: todas
+
+#criar tipo uma serie de informação sobre o que é os tipos de advertência 
+#informar a gravidade da advertência é já recomendar a qual tipo de advertência.
+| suap insdis |  | |  |
+#
