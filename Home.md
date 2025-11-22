@@ -83,6 +83,7 @@ Integração com sistemas SUAP, podendo futuramente unificar dados de desempenho
 # 6. Caso de Uso.
 
 ## 6.1 Diagrama de caso e de uso.
+<img width="2376" height="1688" alt="image" src="https://github.com/user-attachments/assets/138af0e2-1c02-4dc4-98e2-56baac9d95cb" />
 
 ## 6.2 Fluxo de caso de uso.
 | Caso de Uso | Ator principal | Descrição Resumida |
