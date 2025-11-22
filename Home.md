@@ -89,6 +89,9 @@ Integração com sistemas SUAP, podendo futuramente unificar dados de desempenho
 |  |  |  |
 |  |  |  |
 |  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 # 7. Restrições.
 
 ## 7.1 Restrições de Design.
