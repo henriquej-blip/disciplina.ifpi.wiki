@@ -85,18 +85,27 @@ Integração com sistemas SUAP, podendo futuramente unificar dados de desempenho
 ## 6.1 Diagrama de caso e de uso.
 
 ## 6.2 Fluxo de caso de uso.
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Caso de Uso | Ator principal | Descrição Resumida |
+|---|---|---|
+| Registrar Advertência | Professor | Registra o incidente e insere dados da ocorrência no sistema |
+| Aprovar Advertência | Coordenador | Avalia e valida a advertência, definindo o tipo (oral, escrita, suspensão). |
+| Notificar Responsáveis | Pedagogia / Sistema | Envia notificação automática aos responsáveis via e-mail/app e registra retorno. |
+| Consultar Histórico do Aluno | Professor / Coordenador / Pais | Permite visualizar histórico completo de advertências. |
+| Gerar Relatórios | Coordenador / Direção | Gera relatórios gerenciais e dashboards sobre ocorrências e reincidência. |
+| Verificar Reincidência | Sistema | Identifica número de advertências e gera alerta (ex: suspensão após 3 registros). |
+| Login e Controle de Acesso | Todos Usuários | Autentica usuários conforme nível de permissão. |
+| Cadastrar Tipo de Advertência | Coordenador | Define tipo e gravidade (leve, média, grave, suspensão, expulsão). |
+
 # 7. Restrições.
 
 ## 7.1 Restrições de Design.
 
+Deve ser intuitivo e de fácil uso para os profissionais da área, tendo uma interface amigável, sendo compatível com desktop e dispositivos móveis.
+
 ## 7.2 Restrições de Segurança.
+
+Os dados armazenados pelo sistema devem se manter confidenciais, para manter sempre o direito sigilo profissional do paciente, controle de acesso e níveis de usuário, dados protegidos por criptografia.
 
 ## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 
+A metodologia de desenvolvimento da plataforma será baseada em práticas ágeis, Desenvolvimento incremental, DevOps, banco de dados relacional, entrega contínua e comunidades de software livre, tendo seu código fonte disponibilizado gratuitamente para uso por toda a comunidade.
