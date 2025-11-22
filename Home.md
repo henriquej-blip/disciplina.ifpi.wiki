@@ -1,61 +1,94 @@
 # 1. Escopo do Projeto.
 
 
-Criando um programa para ajudar na organização é é demandas no processo de advertência, tratando para ser mais automático e eficiente. O sistema irá organizar informações, registrar ocorrências, permitir acesso multiusuário e melhorar a comunicação entre professores, coordenação, alunos e responsáveis.
+Criando um programa para ajudar na organização é é demandas no processo de advertência, permitir comunicado automatizado com o responsáveis. O sistema irá organizar informações, registrar ocorrências, permitir acesso multiusuário (professores, coordenação, alunos e responsáveis) O propósito principal é tornar o processo mais rápido, eficiente, transparente e padronizado.
 
 # 2. Problema.
-O controle de disciplina precisa ser mais eficiente (etapas automáticas), para que o processo de advertência seja mais rápido, o sistema irá organizar informações, registrar ocorrências, permitir acesso multiusuário (professores e coordenadores).
-
+O processo de advertência utilizado pela instituição é antigo, manual e lento, exigindo formulários físicos, assinaturas presenciais e comunicação por e-mail, o que gera falhas, atrasos e perda de informações. Assim precisa ser mais eficiente com etapas automáticas.
 ## 2.1 Instrução do Problema:
 
-| O problema: | a necessidade de ter um sistema de ocorrência de advertência |
+| O problema: | Falta de sistema automatizado para registro e envio de advertências. |
 | ------------- | -------------------- |
-| O que afeta / quem afeta: | professores, coordenadores, secretaria, alunos e responsáveis, prejudicando o controle disciplinar. |
-| O impacto do problema é  | má comunicação entre escola e família, perda de dados, demora de algumas aplicações  disciplinares  |
-| Uma solução seria | Criar um sistema automatizado, ter níveis de acesso(diferentes funções para cada um), notificações automáticas e relatórios de advertências. |
+| O que afeta / quem afeta: | professores, coordenadores, direção, pedagogia, alunos e responsáveis, prejudicando o controle disciplinar. |
+| O impacto  | má comunicação entre escola e família, perda de dados, demora de algumas aplicações  disciplinares  |
+| solução | Criar um sistema automatizado, com uma função de assinatura online(adoção de termos),ter níveis de acesso(diferentes funções para cada um), notificações automáticas e relatórios de advertências. |
 
 ## 2.2 Problemas a serem resolvidos:
 
 | Problema | Descrição |
 | ---------- | ---------- |
 | Falta de registro | Informações não registradas corretamente ou podem se perder |
-| Comunicação falha | Alunos podem não falar para seus pais |
-| Demora no processo | O coordenador tem que assinar documentos e enviar pelo e-mail |
-| Falta de automação | falta de notificação para o coordenador( 2 advertência caso de expulsão) |
+| Comunicação falha | Alunos podem não falar para seus pais; e-mail pode atrasar |
+| Demora no processo | O coordenador tem que assinar documentos e enviar pelo e-mail, necessitando de formulários físicos e assinturas de terceiros |
+| Falta de automação | falta de notificação para o coordenador sobre a situação do aluno(advertência anteriores) |
 
 # 3. Descrição da Parte Interessada e do Usuário.
 
 | Parte interessada | Descrever |
 | ----------------- | ------ |
-| Professor | registra ocorrência |
-| Coordenador| analisa registros, toma decisões, aprova ou reprova medidas encaminha pedagogia|
-| Pedagogia | encaminha essa advertência para os pais, retorna quando tiver o contato |
+| Professor | registra ocorrência e descreve o fato da indisciplinar |
+| Coordenador| Analisa e decide o tipo de advertência; encaminha à pedagogia.|
+| Pedagogia / ETEP | encaminha essa advertência para os pais, retorna quando tiver o contato |
 | Aluno | Recebe advertências e ver seu histórico |
-| pais | acompanhar e recebem notificações sobre o seu filho/ relatório |
-| Direção | Avalia as decisões tomadas e relatórios gerais |
+| pais / Responsáveis | acompanhar e recebem notificações da advertência e assinar eletronicamente( aceitar os termos) |
+| Direção de Ensino | Avalia as decisões tomadas e relatórios gerais podemdo(aplicar advertência oral, escrita e suspensão) |
+| Diretor Geral | Pode aplicar todas as modalidades de advertência. |
 
 # 4. Visão Geral do Produto.
 
-O produto tem como meta a criação de um sistema de registro de advertência dos alunos, com o propósito de registrar, organizar 
+O produto tem como meta a criação de um sistema que permitirá gerenciar e registrar advertência dos alunos, automatizar comunicação, gerar relatórios e manter histórico.
+
 ## 4.1 Perspectiva do Produto.
-Sistema web integrado voltado para gestão disciplinar, com autenticação de usuários, multiacesso e automação de processos. O produto substituirá planilhas e documentos físicos, centralizando informações em um único ambiente.
+
+Integração com sistemas SUAP, podendo futuramente unificar dados de desempenho e comportamento, com autenticação de usuários, multiacesso e automação de processos. O produto substituirá planilhas e documentos físicos, centralizando informações em um único ambiente.
 
 ## 4.2 Resumo dos Recursos.
 
 |Recursos|Descrever o tipo|
 |--------|----------------|
 | Cadastro de advertências | Registra todos os dados da ocorrência |
-| Classificação por tipo | Ex: leve, média, grave |
+| Classificação por tipo | Ex: leve, média, grave(expulsão) |
+| Assinatura digital | Termos eletrônicos seguros |
+| Notificação Automática | Envio por e-mail ou aplicativo(whatzp) |
 | Histórico por aluno | Visualização em ordem cronológica |
-| Acesso multiusuário |  |
+| Acesso multiusuário | Permita que todas as partes interaçãdas possa acessar e interagir como seu nível de acesso |
+
 # 5. Recursos do Produto(Funcionalidades).
+**O sistema dispõe das seguintes funcionalidades:**
+
+* Registro de ocorrências disciplinar
+* Cadastro e gerenciamento dos tipos de advertências
+* Níveis de acesso de usuários (professor, coordenação, pedagogia, direção e responsáveis)
+* Notificação automática aos responsáveis, Alerta para reincidência (ex: 3 advertências = suspensão).
+* Assinatura digital do termo de advertência
+* Histórico e relatórios de advertências
+* Sistema automático de verificação de reincidência
+* Biblioteca informativa sobre tipos e gravidade das advertências (recomendação advertência a ser aplicada).
+* Dashboard gerencial para análise de dados disciplinares
+
+**TABELA DE FUNCIONALIDADES**
+| Funcionalidades | resumo |
+|-----|------|
+| Registro de Ocorrência | Permite que o professor registre uma indisciplina com descrição e informações do aluno. |
+| Gestão de Advertências | Coordenador avalia o caso e emite advertência (oral, escrita, suspensão ou expulsão). |
+| Notificação Automática | Envia automaticamente comunicado aos responsáveis por e-mail ou aplicativo. |
+| Assinatura Digital | Permite assinatura eletrônica do responsável sobre o termo de advertência. |
+| Níveis de Acesso | Define permissões específicas conforme perfil (professor, coordenador, pedagogia, direção, responsáveis). |
+| Histórico do Aluno | Exibe todas as advertências anteriores e acompanhamento disciplinar. |
+| Relatórios e Dashboard | Gera gráficos e relatórios para análise de disciplina por turma, curso ou período. |
+| Alerta de Reincidência | Sistema identifica quando o aluno atinge 2 ou mais advertências e notifica coordenação para nova medida. |
+| Biblioteca de Normas | Disponibiliza informações sobre regras e tipos de advertências, com exemplos e níveis de gravidade. |
+| Registro de Retorno da Pedagogia | Permite registrar resposta dos responsáveis e finalização do processo. |
 
 # 6. Caso de Uso.
 
 ## 6.1 Diagrama de caso e de uso.
 
 ## 6.2 Fluxo de caso de uso.
- 
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 # 7. Restrições.
 
 ## 7.1 Restrições de Design.
@@ -64,17 +97,3 @@ Sistema web integrado voltado para gestão disciplinar, com autenticação de us
 
 ## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 
-resumo:(entrevista)
-o procedimento posposto foi antigo 
-* o pai tem que assinar a automação não poderia 
-* ETEP
-# imagina  um sistemas de concordância de termos 
-#imagina um sistemas que informe tipo um resumo de advertência para ter acesso para o multi uso das analises
-#quem dar a inflação. a oral e a escrita o coordenador que dar.
-# diretor de ensino: oral, escrita e suspensão
-# diretor geral: todas
-
-#criar tipo uma serie de informação sobre o que é os tipos de advertência 
-#informar a gravidade da advertência é já recomendar a qual tipo de advertência.
-| suap insdis |  | |  |
-#
