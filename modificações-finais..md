@@ -117,6 +117,9 @@ O sistema poderá futuramente integrar-se ao SUAP, permitindo unificação de da
 
 ### 6.1 Diagrama de caso e de uso.
 
+<img width="493" height="468" alt="Captura de tela 2025-12-06 141328" src="https://github.com/user-attachments/assets/c8c8804e-da11-4560-9ed6-fc84c9bffe22" />
+
+
 ### 6.2 Fluxo dos Casos de Uso
 
 | Caso de Uso | Ator | Descrição |
