@@ -27,10 +27,78 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 # 4. Dicionário de Dados
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
 
-|Classe|Atributo|Tipo|Descrição|Regras/Restrições|
-|------|--------|----|---------|-----------------|
-|Pessoa|nome|String(100)|Nome completo da pessoa.|Obrigatório|
-||email|String(100)|Email para login e notificações.|Obrigatório,Único|
-||||||
-|Aluno|matricula|String(50)|Matrícula única do aluno.|Chave primária|
-||||||
+## Classe: Pessoa.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|nome|String(100)|Nome completo da pessoa.|Obrigatório|
+|email|String(100)|Email para login e notificações.|Obrigatório,Único|
+|whatsapp|String(15)|Número de contato para comunicação.|Opcional|
+|senha|int|Senha de Acesso ao sistema.|Obrigatório|
+
+## Classe: Aluno.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|matricula|int|Identificador único do aluno|Obriatório,Único|
+|curso|Curso|O curso ao qual o aluno pertence.|Obrigatório|
+|responsavel|Responsavel|Responsável legal vinculado ao aluno|Obrigatório|
+
+## Classe: Servidor.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|siape|String(20)|Identificador funcional do servidor.|Obrigatório,Único|
+|cargo|Cargo|Cargo ocupado pel servidor|Obrigatótio|
+
+## Calsse: Responsavel.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|parentesco|String(30)|Grau de parentesco com o aluno.|Obrigatório|
+
+## Calsse: Curso.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|nome|String(100)|No,me do curso|Obrigatório|
+|codigo|String(100)|Código identificador do curso.|Obrigatório,Único|
+
+## Calsse: Cargo.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|nome|String(50)|Nome do cargo|Obrigatório|
+
+## Classe: Infracao.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|data|Date|Data da infração|Obrigatório|
+|descricao|String(255)|Descrição detalhada da infração.|Obrigatório|
+|motivo|String(100)|Motivo da infração.|Obrigatório|
+|tipoAdvert|TipoAdvert|Classificação da infração.|Obrigatório.|
+
+## Classe: TipoAdvert.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|Tipo_avert|String(50)|Tipo da Avertência.|Obrigatório|
+|gravidade|String(30)|Grau de gravidade da infração|Obrigatório|
+
+## Classe: Midia.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|foto|png|Imagem assiciada à infração.|Opcional|
+|texto|string|Texto descritivo detalhadamente complementar.|Opcional|
+|video|mp4|Vídeo associado à infração.|Opcional|
+
+## Classe: Penalidade.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|data|Date|Data da aplicação da penalidade.|Obrigatório|
+|descricao|String(255)|Descrição da penalidade|Obrigatório|
+|porcentagem|float|Percentual aplicado,se houver.|Opcional|
+|tipo|string|Tipo de penalidade.|Obrigatório|
+
+## Calsse: Historico.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|infracao|Infracao|Infrações associadas ao aluno.|obrigatório|
+
+## CLasse: Assinatura.
+|Atributo|Tipo|Descrição|Regras/Restrições|
+|--------|----|---------|-----------------|
+|data|Date|Data da assinatura.|Obrigatório.|
