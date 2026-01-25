@@ -5,7 +5,8 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 
 O diagrama abaixo oferece uma representação visual do modelo.
 
-<img width="855" height="497" alt="Captura de tela 2026-01-20 084651" src="https://github.com/user-attachments/assets/55d58916-303c-4aca-ade4-62f6349f99cc" />
+<img width="1103" height="677" alt="Captura de tela 2026-01-25 091443" src="https://github.com/user-attachments/assets/f9130819-7278-44a1-9f80-17e5b51ba226" />
+
 
 # 3. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
