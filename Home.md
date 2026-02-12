@@ -2,6 +2,8 @@
 
 O sistema tem como objetivo modernizar e automatizar todo o processo de registro, análise e conclusão de infrações disciplinares dentro da instituição. Ele substituirá formulários físicos e comunicações manuais, garantindo organização, transparência, rastreabilidade e comunicação eficiente entre professores, coordenação, pedagogia, direção, alunos e responsáveis.
 
+Cada infração possui um identificador único (ID) e um status que evolui conforme as etapas do fluxo.
+
 ### O sistema permitirá:
 
 * Registrar infrações de maneira padronizada
@@ -62,6 +64,12 @@ O professor também destacou que o processo precisa seguir etapas formais da Org
 4. Registrar assinaturas institucionais;
 5. Concluir a infração.
 
+Cada infração possuirá:
+- Identificador único (ID);
+- Status de acompanhamento;
+- Data e hora do registro;
+- Registro de todas as mudanças de etapa (log).
+
 Além disso, permitirá anexar evidências, consultar históricos, gerar relatórios e identificar reincidências.
 
 ### 4.1 Perspectiva do Produto
@@ -80,6 +88,9 @@ O sistema poderá futuramente integrar-se ao SUAP, permitindo unificação de da
 | Acesso multiusuário | Permissões conforme o perfil do usuário. |
 | Rastreamento de Etapas | Acompanhamento das fases até conclusão. |
 | Identificação de reincidência | Sistema verifica automaticamente e sugere medidas. | 
+| Controle de Status | A infração muda de status conforme as etapas do processo. |
+| Notificações Estruturadas | Registro formal de notificações enviadas com data, hora e status. |
+| Prazo de Penalidade | Penalidades podem possuir prazo para cumprimento. |
 
 # 5. Recursos do Produto (Funcionalidades)
 
@@ -132,6 +143,13 @@ O sistema poderá futuramente integrar-se ao SUAP, permitindo unificação de da
 | Assinar Penalidade | Coordenação / Direção | Assinatura institucional conforme gravidade. |
 | Concluir Infração | Sistema / Coordenação | Finaliza processo após todas as etapas. |
 | Gerar Relatórios | Coordenação / Direção | Obtém relatórios gerenciais. |
+
+Observação:
+A infração só poderá ser concluída se:
+- Penalidade estiver registrada;
+- Ciência do aluno confirmada;
+- Ciência do responsável confirmada;
+- Assinaturas institucionais realizadas (quando aplicável).
 
 # 7. Restrições.
 
