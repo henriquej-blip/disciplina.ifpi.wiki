@@ -45,6 +45,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||cargo|Cargo|Cargo ocupado pel servidor|Obrigatótio|
 ||||||
 |Responsavel|parentesco|String(30)|Grau de parentesco com o aluno.|Obrigatório|
+||nome_responsavel|string(50)| O nome do responsável.|Obrigatório|
 ||||||
 |Curso|nome|String(100)|No,me do curso|Obrigatório|
 ||codigo|String(100)|Código identificador do curso.|Obrigatório,Único|
@@ -57,6 +58,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||tipoInfracao|Tipo_Infracao |Classificação da infração.|Obrigatório.|
 || Id_infracao | int | Serve como uma identificador para a ifração | obrigatório |
 || Status | string | Análiza de forma rapida o grau/ detalhe da infração | Obrigatório |
+||midia|Midia|Serve para anexar compração para a infração.|Opcional|
 ||||||
 |TipoInfracao|Tipo_Infracao|String(50)|Tipo da Avertência.|Obrigatório|
 ||gravidade|String(30)|Grau de gravidade da infração|Obrigatório|
@@ -74,3 +76,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Historico|infracao|Infracao|Infrações associadas ao aluno.|obrigatório|
 ||||||
 |Assinatura|data|Date|Data da assinatura.|Obrigatório.|
+|Notificacao|Id_notificacao|int|indificador da notificação.|obrigatório|
+||mensagem|string(200)| mensagem refente a infração.|opcional|
+||DataHora|date| Data da assinatura.|obrigatório|
+|Status|string(30)|Vai ser abordado a qual estado está a infração.|obrigatório |
