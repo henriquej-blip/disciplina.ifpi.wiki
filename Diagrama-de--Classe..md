@@ -5,8 +5,7 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 
 O diagrama abaixo oferece uma representação visual do modelo.
 
-<img width="1103" height="667" alt="Captura de tela 2026-02-12 175548" src="https://github.com/user-attachments/assets/84ba911b-5335-4693-a1c9-803daa3fd9b6" />
-
+<img width="1083" height="673" alt="Captura de tela 2026-02-14 195704" src="https://github.com/user-attachments/assets/13bddb66-9501-41de-bd42-e1d6734d48b6" />
 
 # 3. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
@@ -14,13 +13,13 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Classe|Descrição|Atributos Principais|
 |------|---------|--------------------|
 |Usuario | Superclasse abstrata que representa qualquer usuário autenticado no sistema. |Nome, email, telefone,whatsapp,senha|
-|Aluno|Subclasse de Pessoa. Representa o estudante que comete infrações e possui histórico associado.|matricula,curso,responsavel|
+|Aluno|Subclasse de Pessoa. Representa o estudante que comete infrações e possui histórico associado.|Id_aluno,matricula,curso,responsavel|
 |Servidor|Subclasse de Pessoa. Representa funcionários da instituição responsáveis por registrar infrações e notificações.|siape,cargo|
-|Responsavel|Subclasse de Pessoa. Representa o responsável legal pelo aluno, podendo consultar o histórico.|parentesco|
+|Responsavel|Subclasse de Pessoa. Representa o responsável legal pelo aluno, podendo consultar o histórico.|nome_responsavel, Id_Responsavel,parentesco|
 |Curso|Representa o curso acadêmico ao qual o aluno está vinculado.|nome,codigo|
 |Cargo|Representa o cargo ocupado pelo servidor dentro da instituição.|nome|
-|Infracao|Representa o registro de uma infração cometida por um aluno.|data,descricao,motivo,tipo|
-|TipoInfracao|Classifica a infração conforme tipo e gravidade.|tipo_advert,gravidade|
+|Infracao|Representa o registro de uma infração cometida por um aluno.|Id_infracao,tipo_infracao,dataHora,descricao,status|
+|TipoInfracao|Classifica a infração conforme tipo e gravidade.|tipo_Infracao,gravidade|
 |Midia|Representa mídias anexadas à infração como evidência.|foto.texto,video|
 |Penalidade|Define a penalidade aplicada a uma infração registrada.|data,descricao,porcentagem, tipo|
 |Historico|Armazena o conjunto de infrações associadas a um aluno.|infracao|
@@ -46,6 +45,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||||||
 |Responsavel|parentesco|String(30)|Grau de parentesco com o aluno.|Obrigatório|
 ||nome_responsavel|string(50)| O nome do responsável.|Obrigatório|
+||Id_Responsavel|int|Forma de identificar o responsável|obrigatório|
 ||||||
 |Curso|nome|String(100)|No,me do curso|Obrigatório|
 ||codigo|String(100)|Código identificador do curso.|Obrigatório,Único|
